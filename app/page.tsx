@@ -1,19 +1,41 @@
-import { Button } from "@/components/ui/button"
+import { Announcement } from "@/components/site/announcement"
+import { Coaches } from "@/components/site/coaches"
+import { Contact } from "@/components/site/contact"
+import { Footer } from "@/components/site/footer"
+import { Hero } from "@/components/site/hero"
+import { Location } from "@/components/site/location"
+import { Marquee } from "@/components/site/marquee"
+import { Navbar } from "@/components/site/navbar"
+import { Pricing } from "@/components/site/pricing"
+import { Schedule } from "@/components/site/schedule"
+import { Services } from "@/components/site/services"
+import { Stats } from "@/components/site/stats"
+import { Testimonials } from "@/components/site/testimonials"
+import { Tour } from "@/components/site/tour"
+import { WhatsappFab } from "@/components/site/whatsapp-fab"
+import { Why } from "@/components/site/why"
 
 export default function Page() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
-    </div>
+    <>
+      <Announcement />
+      <Navbar />
+      <main>
+        <Hero />
+        <Marquee />
+        <Stats />
+        <Services />
+        <Why />
+        <Coaches />
+        <Pricing />
+        <Schedule />
+        <Tour />
+        <Testimonials />
+        <Location />
+        <Contact />
+      </main>
+      <Footer />
+      <WhatsappFab />
+    </>
   )
 }
