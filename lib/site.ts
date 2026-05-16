@@ -1,8 +1,8 @@
 export const site = {
   name: "Gym Zone Fitness",
   tagline: "Train hard. Stay humble.",
-  phone: "+971 50 000 0000",
-  whatsapp: "971500000000",
+  phone: "+971 55 933 0061",
+  whatsapp: "971559330061",
   instagram: "https://www.instagram.com/gymzoneshj/",
   googleMaps: "https://www.google.com/maps/search/?api=1&query=Gym+Zone+Fitness+Al+Sajaa+Sharjah",
   location: {
@@ -110,7 +110,7 @@ export const coaches: Coach[] = [
     bio: "Brings the energy. Sara's cycling classes are the reason the 6 PM slot fills up first every week.",
     specialties: ["Indoor cycling", "HIIT", "Group classes"],
     image:
-      "https://images.unsplash.com/photo-1518310383802-640c2de933d2?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1571019613914-85f342c6a11e?auto=format&fit=crop&w=900&q=80",
   },
 ]
 
